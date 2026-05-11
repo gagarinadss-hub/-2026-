@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4 шага до 150 000 руб/мес на Нейро-сотрудниках — НейроБаза</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --raspberry: #B35A8A;
+    --raspberry-light: #d688b0;
+    --raspberry-dark: #7a2e5a;
+    --strawberry: #F6B7C7;
+    --strawberry-dark: #c4607a;
+    --lavender: #B6A5CE;
+    --lavender-light: #ddd5ee;
+    --lavender-dark: #6b5490;
+    --violet: #523F77;
+    --violet-light: #7a6aa0;
+    --blueberry: #7880AE;
+    --blueberry-dark: #3a4278;
+    --frost: #A3BBD7;
+    --frost-dark: #5a7898;
+    --bg: #1e1430;
+    --bg2: #261a3a;
+    --bg3: #2f2248;
+    --text: #f0e8f8;
+    --text-muted: #b8a8d0;
+    --white: #ffffff;
+    --radius: 24px;
+    --radius-sm: 14px;
+    --glow-raspberry: 0 0 32px rgba(179,90,138,0.25);
+    --glow-violet: 0 0 32px rgba(82,63,119,0.4);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 17px;
+    line-height: 1.75;
+  }
+
+  /* ── ORBS background decoration ── */
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.18;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* ── TOP BAR ── */
+  .top-bar {
+    background: var(--raspberry);
+    text-align: center;
+    padding: 11px 20px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 0.4px;
+    position: relative;
+    z-index: 10;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    background: var(--bg);
+    padding: 72px 20px 60px;
+    text-align: center;
+  }
+  .hero .orb-1 { width: 500px; height: 500px; background: var(--raspberry); top: -120px; left: -80px; }
+  .hero .orb-2 { width: 400px; height: 400px; background: var(--violet); bottom: -80px; right: -60px; }
+  .hero .orb-3 { width: 300px; height: 300px; background: var(--blueberry); top: 40%; left: 50%; transform: translateX(-50%); }
+  .hero-inner { position: relative; z-index: 2; max-width: 780px; margin: 0 auto; }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(179,90,138,0.2);
+    border: 1px solid rgba(179,90,138,0.5);
+    color: var(--strawberry);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 7px 20px;
+    border-radius: 50px;
+    margin-bottom: 28px;
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(30px, 5.5vw, 56px);
+    font-weight: 800;
+    line-height: 1.15;
+    color: var(--white);
+    margin-bottom: 22px;
+  }
+  .hero h1 em {
+    font-style: normal;
+    color: var(--strawberry);
+  }
+  .hero-sub {
+    font-size: 18px;
+    color: var(--text-muted);
+    max-width: 580px;
+    margin: 0 auto 36px;
+    font-weight: 400;
+  }
+  .hero-img {
+    width: 100%;
+    max-width: 680px;
+    border-radius: var(--radius);
+    margin: 0 auto 36px;
+    display: block;
+    border: 2px solid rgba(179,90,138,0.3);
+    box-shadow: var(--glow-raspberry);
+  }
+
+  /* ── BUTTONS ── */
+  .btn {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--raspberry) 0%, var(--violet) 100%);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 18px 44px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: transform .15s, box-shadow .15s;
+    box-shadow: var(--glow-raspberry);
+    letter-spacing: 0.2px;
+    position: relative;
+    z-index: 2;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 0 48px rgba(179,90,138,0.45); }
+  .btn-outline {
+    display: inline-block;
+    background: transparent;
+    border: 2px solid var(--raspberry);
+    color: var(--strawberry);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 16px 44px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: background .15s, transform .15s;
+  }
+  .btn-outline:hover { background: rgba(179,90,138,0.15); transform: translateY(-2px); }
+
+  /* ── SECTION ── */
+  .section { max-width: 760px; margin: 0 auto; padding: 60px 24px; position: relative; z-index: 2; }
+  .section-sm { max-width: 640px; margin: 0 auto; padding: 48px 24px; position: relative; z-index: 2; }
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--raspberry-light);
+    margin-bottom: 12px;
+  }
+  .section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(24px, 4vw, 40px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: var(--white);
+  }
+  .section h2 em { font-style: normal; color: var(--strawberry); }
+  .section p { color: var(--text-muted); }
+
+  /* ── DIVIDER ── */
+  .divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(179,90,138,0.4), rgba(120,128,174,0.4), transparent);
+    margin: 0;
+  }
+
+  /* ── CHECKS ── */
+  .checks { display: flex; flex-direction: column; gap: 10px; max-width: 520px; margin: 0 auto 36px; text-align: left; }
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(182,165,206,0.2);
+    border-radius: var(--radius-sm);
+    padding: 13px 16px;
+    font-weight: 500;
+    font-size: 15px;
+    color: var(--text);
+  }
+  .check-icon {
+    width: 26px; height: 26px; flex-shrink: 0;
+    background: rgba(179,90,138,0.25);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; color: var(--strawberry);
+    border: 1px solid rgba(179,90,138,0.4);
+  }
+
+  /* ── STATS ── */
+  .stats-bg { background: var(--bg2); }
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 14px;
+  }
+  .stat-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(182,165,206,0.15);
+    border-radius: var(--radius-sm);
+    padding: 22px 16px;
+    text-align: center;
+  }
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px; font-weight: 800;
+    color: var(--strawberry);
+    display: block; line-height: 1; margin-bottom: 8px;
+  }
+  .stat-label { font-size: 13px; color: var(--text-muted); font-weight: 500; }
+
+  /* ── CALLOUT ── */
+  .callout {
+    background: rgba(179,90,138,0.1);
+    border: 1px solid rgba(179,90,138,0.3);
+    border-radius: var(--radius);
+    padding: 28px 30px;
+    margin: 28px 0;
+  }
+  .callout p { font-size: 17px; font-weight: 500; color: var(--text); line-height: 1.65; }
+  .callout-violet {
+    background: rgba(82,63,119,0.2);
+    border: 1px solid rgba(120,128,174,0.3);
+    border-radius: var(--radius);
+    padding: 28px 30px;
+    margin: 28px 0;
+  }
+  .callout-violet p { font-size: 17px; font-weight: 500; color: var(--text); line-height: 1.65; }
+
+  /* ── AUTHOR ── */
+  .author-wrap { background: var(--bg3); }
+  .author-card {
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(182,165,206,0.15);
+    border-radius: var(--radius);
+    padding: 30px;
+  }
+  .author-img { width: 110px; height: 110px; border-radius: 50%; object-fit: cover; border: 3px solid var(--raspberry); flex-shrink: 0; }
+  .author-card h3 { font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 4px; }
+  .author-role { font-size: 12px; font-weight: 700; color: var(--raspberry-light); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px; }
+  .author-card p { font-size: 15px; color: var(--text-muted); line-height: 1.65; }
+  .author-stat {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(179,90,138,0.15);
+    border: 1px solid rgba(179,90,138,0.3);
+    border-radius: 50px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--strawberry);
+    margin-top: 12px;
+    margin-right: 8px;
+  }
+
+  /* ── 4 STEPS ── */
+  .steps-bg { background: var(--bg); }
+  .step-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(182,165,206,0.15);
+    border-radius: var(--radius);
+    padding: 30px;
+    margin-bottom: 16px;
+    position: relative;
+    overflow: hidden;
+    transition: border-color .2s;
+  }
+  .step-card:hover { border-color: rgba(179,90,138,0.4); }
+  .step-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(to right, var(--raspberry), var(--blueberry));
+    border-radius: var(--radius) var(--radius) 0 0;
+  }
+  .step-header { display: flex; align-items: center; gap: 18px; margin-bottom: 16px; }
+  .step-num {
+    min-width: 52px; height: 52px;
+    background: linear-gradient(135deg, var(--raspberry-dark), var(--violet));
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px; font-weight: 800;
+    color: var(--white);
+    flex-shrink: 0;
+    box-shadow: var(--glow-raspberry);
+  }
+  .step-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px; font-weight: 700;
+    color: var(--white);
+    line-height: 1.2;
+  }
+  .step-card p { font-size: 15px; color: var(--text-muted); line-height: 1.7; }
+  .step-tag {
+    display: inline-block;
+    font-size: 12px; font-weight: 700;
+    color: var(--strawberry);
+    background: rgba(246,183,199,0.1);
+    border: 1px solid rgba(246,183,199,0.25);
+    border-radius: 50px;
+    padding: 4px 14px;
+    margin-top: 14px;
+  }
+  .step-example {
+    background: rgba(82,63,119,0.2);
+    border: 1px solid rgba(120,128,174,0.25);
+    border-radius: var(--radius-sm);
+    padding: 14px 18px;
+    margin-top: 16px;
+    font-size: 14px;
+    color: var(--lavender-light);
+    font-style: italic;
+    line-height: 1.6;
+  }
+  .step-example strong { font-style: normal; color: var(--frost); display: block; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 6px; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-bg { background: var(--bg2); }
+  .testimonials {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin: 28px 0;
+  }
+  .testimonial {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(182,165,206,0.15);
+    border-radius: var(--radius);
+    padding: 0;
+    overflow: hidden;
+  }
+  .testimonial img { width: 100%; display: block; }
+  .testimonial-body { padding: 18px 20px; }
+  .testimonial-badge {
+    display: inline-block;
+    background: rgba(179,90,138,0.2);
+    border: 1px solid rgba(179,90,138,0.4);
+    color: var(--strawberry);
+    font-size: 13px; font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 50px;
+    margin-bottom: 8px;
+  }
+  .testimonial-body p { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+
+  /* ── INCOME CALC ── */
+  .calc-bg { background: var(--bg3); }
+  .calc-row {
+    display: flex;
+    gap: 16px;
+    align-items: stretch;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .calc-card {
+    flex: 1;
+    min-width: 200px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(182,165,206,0.15);
+    border-radius: var(--radius-sm);
+    padding: 20px;
+  }
+  .calc-card h4 { font-size: 15px; font-weight: 700; color: var(--lavender); margin-bottom: 6px; }
+  .calc-card .time { font-size: 12px; color: var(--text-muted); margin-bottom: 10px; }
+  .calc-card .price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px; font-weight: 800;
+    color: var(--strawberry);
+  }
+  .calc-total {
+    background: linear-gradient(135deg, rgba(179,90,138,0.2), rgba(82,63,119,0.25));
+    border: 1px solid rgba(179,90,138,0.35);
+    border-radius: var(--radius);
+    padding: 28px 30px;
+    text-align: center;
+    margin-top: 20px;
+  }
+  .calc-total h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(22px, 4vw, 36px);
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1.3;
+    margin-bottom: 8px;
+  }
+  .calc-total p { font-size: 16px; color: var(--text-muted); }
+
+  /* ── WHY PAY ── */
+  .why-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(163,187,215,0.2);
+    border-radius: var(--radius);
+    padding: 28px;
+    margin-bottom: 16px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+  .why-icon {
+    min-width: 48px; height: 48px;
+    background: rgba(163,187,215,0.1);
+    border: 1px solid rgba(163,187,215,0.25);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; flex-shrink: 0;
+  }
+  .why-card h4 { font-size: 17px; font-weight: 700; color: var(--white); margin-bottom: 6px; }
+  .why-card p { font-size: 14px; color: var(--text-muted); line-height: 1.65; }
+
+  /* ── LESSONS ── */
+  .lessons-bg { background: var(--bg2); }
+  .lesson-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(182,165,206,0.1);
+  }
+  .lesson-item:last-child { border-bottom: none; }
+  .lesson-num {
+    min-width: 38px; height: 38px;
+    background: rgba(82,63,119,0.4);
+    border: 1px solid rgba(120,128,174,0.3);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 14px;
+    color: var(--lavender);
+    flex-shrink: 0;
+  }
+  .lesson-item h4 { font-size: 16px; font-weight: 700; color: var(--white); margin-bottom: 4px; }
+  .lesson-item p { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+
+  /* ── PATHS ── */
+  .paths { display: flex; flex-direction: column; gap: 14px; margin: 28px 0; }
+  .path-card {
+    border-radius: var(--radius);
+    padding: 24px 26px;
+    border: 1px solid rgba(182,165,206,0.15);
+  }
+  .path-card.bad { background: rgba(120,128,174,0.06); }
+  .path-card.good {
+    background: linear-gradient(135deg, rgba(179,90,138,0.15), rgba(82,63,119,0.2));
+    border-color: rgba(179,90,138,0.35);
+    box-shadow: var(--glow-raspberry);
+  }
+  .path-num {
+    font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .path-card.bad .path-num { color: var(--blueberry); }
+  .path-card.good .path-num { color: var(--strawberry); }
+  .path-card h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 700;
+    color: var(--white); margin-bottom: 10px;
+  }
+  .path-card p { font-size: 15px; color: var(--text-muted); line-height: 1.65; }
+
+  /* ── HIGHLIGHT BOX ── */
+  .highlight {
+    background: linear-gradient(135deg, var(--raspberry-dark), var(--violet));
+    border-radius: var(--radius);
+    padding: 36px 30px;
+    text-align: center;
+    margin: 32px 0;
+    box-shadow: var(--glow-violet);
+  }
+  .highlight h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(22px, 4vw, 34px);
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1.3;
+    margin-bottom: 10px;
+  }
+  .highlight p { font-size: 16px; color: rgba(255,255,255,0.8); }
+
+  /* ── DEMAND STAT ── */
+  .demand-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(120,128,174,0.25);
+    border-radius: var(--radius);
+    padding: 28px;
+    margin: 24px 0;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .demand-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 60px; font-weight: 800;
+    color: var(--strawberry);
+    line-height: 1;
+    flex-shrink: 0;
+  }
+  .demand-card p { font-size: 16px; color: var(--text-muted); }
+  .demand-card strong { color: var(--white); }
+
+  /* ── URGENCY ── */
+  .urgency-bg { background: var(--raspberry-dark); }
+  .urgency-inner { max-width: 680px; margin: 0 auto; padding: 50px 24px; text-align: center; }
+  .urgency-inner h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(24px, 4vw, 38px);
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: 14px;
+    line-height: 1.2;
+  }
+  .urgency-inner p { font-size: 16px; color: rgba(255,255,255,0.8); max-width: 520px; margin: 0 auto 28px; }
+  .limit-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 50px;
+    padding: 8px 22px;
+    font-size: 14px; font-weight: 700;
+    color: var(--white);
+    margin-bottom: 24px;
+  }
+
+  /* ── FINAL CTA ── */
+  .final-bg {
+    background: var(--bg);
+    position: relative;
+    overflow: hidden;
+  }
+  .final-bg .orb-f1 { width: 600px; height: 600px; background: var(--raspberry); bottom: -200px; right: -150px; }
+  .final-bg .orb-f2 { width: 400px; height: 400px; background: var(--violet); top: -100px; left: -100px; }
+  .final-inner {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 72px 24px;
+    text-align: center;
+    position: relative; z-index: 2;
+  }
+  .final-inner h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(28px, 5vw, 48px);
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+  .final-inner p { font-size: 17px; color: var(--text-muted); max-width: 500px; margin: 0 auto 32px; }
+  .steps-list {
+    text-align: left;
+    max-width: 440px;
+    margin: 0 auto 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .steps-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text);
+    list-style: none;
+  }
+  .steps-list li .num {
+    width: 28px; height: 28px;
+    background: var(--raspberry);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 700;
+    color: var(--white); flex-shrink: 0;
+  }
+  .free-label { font-size: 13px; color: var(--text-muted); margin-top: 16px; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #110c1e;
+    color: rgba(255,255,255,0.35);
+    text-align: center;
+    padding: 28px 20px;
+    font-size: 13px;
+  }
+  footer a { color: rgba(255,255,255,0.4); }
+
+  /* ── UTILITIES ── */
+  .text-center { text-align: center; }
+  .mt-24 { margin-top: 24px; }
+  .mt-32 { margin-top: 32px; }
+  .mb-24 { margin-bottom: 24px; }
+  .tag-frost {
+    display: inline-block;
+    background: rgba(163,187,215,0.1);
+    border: 1px solid rgba(163,187,215,0.25);
+    color: var(--frost);
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 1.5px; text-transform: uppercase;
+    padding: 5px 14px; border-radius: 50px;
+    margin-bottom: 14px;
+  }
+
+  @media (max-width: 600px) {
+    .author-card { flex-direction: column; }
+    .author-img { width: 80px; height: 80px; }
+    .calc-row { flex-direction: column; }
+    .demand-card { flex-direction: column; gap: 12px; }
+    .demand-num { font-size: 44px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">⚡ Осталось всего 20 мест на бесплатный тест-драйв — читайте до конца</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="hero-inner">
+    <div class="hero-badge">Новая профессия 2025–2026</div>
+    <h1>4 простых шага до первых<br><em>30 000–150 000 руб/мес</em><br>на Нейро-сотрудниках</h1>
+    <p class="hero-sub">Направление, где новички без опыта зарабатывают больше профессионалов с 10-летним стажем</p>
+
+    <img class="hero-img"
+      src="https://i.1.creatium.io/disk2/4b/72/f5/26276635ab8405aab8f960970f89646b18/screenshot_443.png"
+      alt="Система заработка на нейро-сотрудниках" loading="lazy">
+
+    <div class="checks">
+      <div class="check-item"><div class="check-icon">✓</div> Без опыта, программирования и технических знаний</div>
+      <div class="check-item"><div class="check-icon">✓</div> 1–2 часа вечером, не увольняясь с работы</div>
+      <div class="check-item"><div class="check-icon">✓</div> Первые деньги уже через 3–4 недели</div>
+      <div class="check-item"><div class="check-icon">✓</div> Один раз создал — продаёшь много раз</div>
+    </div>
+
+    <a href="https://t.me/m/X9M56fGuODIy" class="btn">Хочу попасть на бесплатный тест-драйв →</a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- STATS -->
+<section class="stats-bg">
+  <div class="section">
+    <div class="stats">
+      <div class="stat-card">
+        <span class="stat-num">150К</span>
+        <span class="stat-label">Доход в месяц</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">23М+</span>
+        <span class="stat-label">Заработано учениками</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">6×</span>
+        <span class="stat-label">Рост спроса за 4 мес.</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">20</span>
+        <span class="stat-label">Мест на тест-драйв</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- TESTIMONIALS BLOCK 1 -->
+<section class="testimonials-bg">
+  <div class="section text-center">
+    <div class="section-label">Реальные результаты</div>
+    <h2>Десятки людей уже зарабатывают 30–150 тыс. руб. в месяц</h2>
+    <div class="testimonials" style="margin-top:28px;">
+      <div class="testimonial">
+        <img src="https://i.1.creatium.io/disk2/97/0f/d7/b4ced042795eae755ec3b43e20f76b1617/screenshot_430.png" alt="Отзыв 1" loading="lazy">
+        <div class="testimonial-body">
+          <div class="testimonial-badge">+47 000 руб/мес</div>
+          <p>Начала без опыта — закрыла первый проект за 2 недели</p>
+        </div>
+      </div>
+      <div class="testimonial">
+        <img src="https://i.1.creatium.io/disk2/42/4e/82/984e24fa0a6f45aa4116458c47fa54b11b/screenshot_437.png" alt="Отзыв 2" loading="lazy">
+        <div class="testimonial-body">
+          <div class="testimonial-badge">+85 000 руб/мес</div>
+          <p>Работаю вечерами, не уволился с основной работы</p>
+        </div>
+      </div>
+      <div class="testimonial">
+        <img src="https://i.1.creatium.io/disk2/9e/ae/39/5d3b9f3ce84feeb3d4b252a15d9295a424/screenshot_432.png" alt="Отзыв 3" loading="lazy">
+        <div class="testimonial-body">
+          <div class="testimonial-badge">+120 000 руб/мес</div>
+          <p>Превысила основную зарплату. Думаю уходить с работы</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- AUTHOR -->
+<section class="author-wrap">
+  <div class="section-sm">
+    <div class="section-label text-center">Об авторе</div>
+    <div class="author-card">
+      <img class="author-img"
+        src="https://i.1.creatium.io/disk2/37/15/86/4289e2dfd2e3d0c515815a78b2c2a3a3bb/screenshot_457.png"
+        alt="Дмитрий Ледовских" loading="lazy">
+      <div>
+        <h3>Дмитрий Ледовских</h3>
+        <div class="author-role">Эксперт по нейро-сотрудникам</div>
+        <p>15 лет наёмной работы с 9 до 6. В 2023 году начал изучать нейросети, завёл Telegram-канал. Создал первых нейро-помощников — продал их бизнесам по 300 000 ₽ каждый. Сегодня ученики заработали суммарно более 23 миллионов рублей.</p>
+        <div>
+          <span class="author-stat">🏆 «Прорыв года в нейросетях»</span>
+          <span class="author-stat">👥 23 млн руб. учеников</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- WHAT IS NEURO EMPLOYEE -->
+<section>
+  <div class="section">
+    <div class="section-label">Что такое нейро-сотрудник</div>
+    <h2>Виртуальный помощник, который работает <em>24/7</em> и заменяет целые отделы</h2>
+    <p style="margin-bottom:24px;">Специалист по нейро-сотрудникам создаёт ИИ-агентов для бизнеса. Их ещё называют ИИ-ассистенты, ИИ-помощники — это всё одно и то же.</p>
+
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap:12px; margin-bottom:28px;">
+      <div class="why-card" style="flex-direction:column; gap:12px; padding:20px;">
+        <div class="why-icon">💬</div>
+        <div>
+          <h4 style="font-size:15px;">Отвечают клиентам</h4>
+          <p style="font-size:13px;">В мессенджерах и на сайте круглосуточно, без выходных</p>
+        </div>
+      </div>
+      <div class="why-card" style="flex-direction:column; gap:12px; padding:20px;">
+        <div class="why-icon">📋</div>
+        <div>
+          <h4 style="font-size:15px;">Принимают заявки</h4>
+          <p style="font-size:13px;">Записывают на услуги, собирают контакты автоматически</p>
+        </div>
+      </div>
+      <div class="why-card" style="flex-direction:column; gap:12px; padding:20px;">
+        <div class="why-icon">📞</div>
+        <div>
+          <h4 style="font-size:15px;">Звонят клиентам</h4>
+          <p style="font-size:13px;">Обрабатывают возражения, консультируют по товарам</p>
+        </div>
+      </div>
+      <div class="why-card" style="flex-direction:column; gap:12px; padding:20px;">
+        <div class="why-icon">🤖</div>
+        <div>
+          <h4 style="font-size:15px;">Не болеют, не уходят</h4>
+          <p style="font-size:13px;">Заменяют работу живых людей в целых отделах</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- DEMAND STAT -->
+    <div class="demand-card">
+      <div class="demand-num">6×</div>
+      <div>
+        <p><strong>С июля по октябрь 2025 года</strong> количество запросов «ИИ-агенты» в Яндексе выросло с 36 000 до 215 000 — рост в 6 раз всего за 4 месяца.</p>
+        <p style="margin-top:8px;">Спрос взрывается — а специалистов почти нет.</p>
+      </div>
+    </div>
+
+    <img style="width:100%; border-radius:var(--radius); margin:20px 0; border:1px solid rgba(120,128,174,0.2);"
+      src="https://i.1.creatium.io/disk2/40/8d/84/0a57cc85fae96172b4603ec32d1c298567/screenshot_454.png"
+      alt="Статистика роста запросов" loading="lazy">
+
+    <div class="callout-violet">
+      <p>Герман Греф, председатель правления Сбербанка, называет это «колоссальным дефицитом специалистов» и «трендом следующего десятилетия». Пока все говорят о будущем — другие зарабатывают прямо сейчас.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 4 STEPS -->
+<section class="steps-bg">
+  <div class="section">
+    <div class="section-label text-center">Система заработка</div>
+    <h2 class="text-center">4 простых шага до первых <em>30 000–150 000 ₽</em></h2>
+    <p class="text-center" style="max-width:560px; margin:0 auto 36px;">Каждый шаг займёт от 15 минут до пары часов. Никакого кода, никакого английского.</p>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">1</div>
+        <h3>Выбираете, для кого создать нейро-сотрудника</h3>
+      </div>
+      <p>Не нужно искать экзотическую нишу. Просто возьмите то, с чем вы сталкиваетесь в жизни. Ходите на ресницы? Помощник для мастеров. Бываете в кафе? Помощник для ресторанов. Всё вокруг вас — потенциальные клиенты.</p>
+      <div class="step-example">
+        <strong>Главное правило</strong>
+        Выбирайте нишу, в которой хоть немного разбираетесь — так проще объяснить нейросети, что нужно сделать.
+      </div>
+      <span class="step-tag">⏱ 10–15 минут</span>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">2</div>
+        <h3>Учитесь правильно разговаривать с нейросетью</h3>
+      </div>
+      <p>Представьте личного супер-специалиста, который умеет абсолютно всё. Ему нужно только правильно объяснить ЧТО делать — не КАК. Вы не пишете код. Вы общаетесь на русском языке.</p>
+      <div class="step-example">
+        <strong>Пример промпта</strong>
+        «Создай блок, в котором нужно спросить у клиента номер телефона. Если он напишет номер — поблагодари и спроси удобное время для записи. Если откажется — предложи оставить email.»
+      </div>
+      <p style="margin-top:12px; font-size:14px;">Это как с таксистом: не нужно уметь водить. Просто скажи «На Ленина, 25».</p>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">3</div>
+        <h3>Собираете нейро-сотрудника как конструктор</h3>
+      </div>
+      <p>Специальные сервисы на русском языке с простыми интерфейсами. Внутри готовые шаблоны. Ваша задача — адаптировать под конкретного клиента.</p>
+      <div class="step-example">
+        <strong>Пример для салона красоты</strong>
+        Приветствие → Узнать услугу → Показать цены → Уточнить время → Записать клиента → Отправить мастеру → Прислать напоминание
+      </div>
+      <p style="margin-top:12px; font-size:14px;">Вся техническая часть на нейросети. Вы только говорите ЧТО должно происходить — она решает КАК.</p>
+      <span class="step-tag">⏱ 2–4 часа на одного помощника</span>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">4</div>
+        <h3>Показываете готового нейро-сотрудника и получаете деньги</h3>
+      </div>
+      <p>Клиенты буквально вокруг вас. Салон, где стрижётесь. Кафе, где пьёте кофе. Фитнес-клуб, куда ходите. Если боитесь продавать — собственники бизнесов сами ищут таких специалистов.</p>
+      <img style="width:100%; border-radius:var(--radius-sm); margin:16px 0; border:1px solid rgba(120,128,174,0.2);"
+        src="https://i.1.creatium.io/disk2/64/5d/9e/f1bfd5984bfb1d05bbc4f55e159105c6c5/screenshot_460.png"
+        alt="Запросы от бизнеса" loading="lazy">
+      <p style="font-size:14px;">Один раз создали — продаёте много раз. Адаптация под новый салон: <strong>1–1.5 часа работы</strong> → ещё 30 000–50 000 ₽.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- INCOME CALC -->
+<section class="calc-bg">
+  <div class="section">
+    <div class="section-label text-center">Считаем доход</div>
+    <h2 class="text-center">На конкретном примере: <em>салоны красоты</em></h2>
+
+    <div class="calc-row" style="margin-top:28px;">
+      <div class="calc-card">
+        <h4>Первый клиент</h4>
+        <div class="time">⏱ 4–8 часов (3–5 вечеров)</div>
+        <div class="price">30–50К ₽</div>
+        <p style="font-size:13px; color:var(--text-muted); margin-top:8px;">Создаёте с нуля. Новички берут 15–35К, опытные — 50–70К</p>
+      </div>
+      <div class="calc-card">
+        <h4>Второй клиент</h4>
+        <div class="time">⏱ 1.5–2 часа</div>
+        <div class="price">30–50К ₽</div>
+        <p style="font-size:13px; color:var(--text-muted); margin-top:8px;">Адаптируете готовое: меняете название, фото, цены, контакты</p>
+      </div>
+      <div class="calc-card">
+        <h4>Третий клиент</h4>
+        <div class="time">⏱ 1.5–2 часа</div>
+        <div class="price">30–50К ₽</div>
+        <p style="font-size:13px; color:var(--text-muted); margin-top:8px;">Ещё быстрее — схема отработана, адаптация на автопилоте</p>
+      </div>
+    </div>
+
+    <div class="calc-total">
+      <h3>~6–8 часов чистого времени → 70 000–150 000 рублей</h3>
+      <p>Это ~16 000 рублей за час работы. Покажите другую работу с такой ставкой для новичка.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- WHY PAY SO MUCH -->
+<section>
+  <div class="section">
+    <div class="section-label">Почему платят так много</div>
+    <h2>Почему компании готовы платить <em>30 000–50 000 ₽</em> за одного нейро-сотрудника?</h2>
+
+    <img style="width:100%; border-radius:var(--radius); margin:20px 0; border:1px solid rgba(120,128,174,0.2);"
+      src="https://i.1.creatium.io/disk2/57/48/e2/5c925485928dc5514ed7804cb11329566d/screenshot_456.png"
+      alt="DDX Fitness кейс" loading="lazy">
+
+    <div class="why-card">
+      <div class="why-icon">💰</div>
+      <div>
+        <h4>Экономия миллионов на зарплатах</h4>
+        <p>Директор DDX Fitness рассказала: один нейро-сотрудник полностью заменил отдел первичных операторов колл-центра. Экономия — миллионы рублей только на зарплатах.</p>
+      </div>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">⚡</div>
+      <div>
+        <h4>Работает 24/7, не болеет, не уходит</h4>
+        <p>Фитнес-клубы, салоны, интернет-магазины, онлайн-школы — всем нужны помощники. Тысячи компаний прямо сейчас ищут специалистов. Но создавать их пока почти никто не умеет.</p>
+      </div>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">📈</div>
+      <div>
+        <h4>Огромный дефицит специалистов</h4>
+        <p>Спрос растёт в 6 раз за 4 месяца. Специалистов — единицы. Классическая ситуация «золотой лихорадки»: огромный спрос + минимальное предложение = большие деньги для тех, кто входит первым.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 3 PATHS -->
+<section style="background:var(--bg2);">
+  <div class="section">
+    <div class="section-label text-center">Ваш выбор</div>
+    <h2 class="text-center">Сегодня у вас есть <em>3 пути</em></h2>
+
+    <div class="paths">
+      <div class="path-card bad">
+        <div class="path-num">Путь 1</div>
+        <h4>Оставить всё как есть</h4>
+        <p>Закрыть страницу, вернуться к обычной жизни. Та же работа, те же проблемы. А тем временем спрос на ИИ-помощников будет расти. Те, кто начал сейчас, заработают первые сотни тысяч. И вы скажете: «Эх, надо было тогда попробовать».</p>
+      </div>
+      <div class="path-card bad">
+        <div class="path-num">Путь 2</div>
+        <h4>Разбираться самостоятельно</h4>
+        <p>Гуглить. Смотреть бесплатные видео. Метод проб и ошибок. 95% бросят через неделю — информация разрозненная, непонятно с чего начать. Теоретически можно. Практически — год-полтора проб и ошибок.</p>
+      </div>
+      <div class="path-card good">
+        <div class="path-num">✦ Путь 3 — Рекомендуемый</div>
+        <h4>Получить готовую систему и кратно сократить путь</h4>
+        <p>Зачем тратить время — самое драгоценное, что у нас есть — если можно получить здесь и сейчас то, что проверено 3-летним опытом и уже принесло ученикам 23 миллиона рублей?</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- OFFER -->
+<section class="lessons-bg">
+  <div class="section">
+    <div class="section-label text-center">Что вы получаете</div>
+    <h2 class="text-center">Бесплатный тест-драйв профессии<br>«Специалист по Нейро-сотрудникам»</h2>
+
+    <img style="width:100%; max-width:600px; border-radius:var(--radius); margin:28px auto; display:block; border:1px solid rgba(179,90,138,0.25); box-shadow:var(--glow-raspberry);"
+      src="https://i.1.creatium.io/disk2/68/04/aa/61b775e1951b10e106d433844f86947a69/maks.png"
+      alt="Тест-драйв профессии" loading="lazy">
+
+    <div class="callout" style="margin-bottom:32px;">
+      <p>Это не теория, а практика «делай раз, делай два, делай три». 5 практических уроков + личный разбор с пошаговым планом на 150 000 ₽ — <strong>всё бесплатно.</strong></p>
+    </div>
+
+    <div class="tag-frost">Часть 1 — 5 практических уроков</div>
+
+    <div>
+      <div class="lesson-item">
+        <div class="lesson-num">1</div>
+        <div>
+          <h4>Почему новички зарабатывают больше профессионалов с 10-летним стажем</h4>
+          <p>Какой навык стоит дороже всего в 2025 году и почему отсутствие опыта может быть преимуществом.</p>
+        </div>
+      </div>
+      <div class="lesson-item">
+        <div class="lesson-num">2</div>
+        <div>
+          <h4>За каких нейро-сотрудников платят 30 000–70 000 ₽</h4>
+          <p>Конкретные примеры и цифры спроса — откуда берутся деньги в этом направлении.</p>
+        </div>
+      </div>
+      <div class="lesson-item">
+        <div class="lesson-num">3</div>
+        <div>
+          <h4>Собираем первого нейро-сотрудника за 15 минут</h4>
+          <p>Пошагово, без кода и программирования. Вы сделаете своего первого помощника прямо во время урока.</p>
+        </div>
+      </div>
+      <div class="lesson-item">
+        <div class="lesson-num">4</div>
+        <div>
+          <h4>3 проверенных способа поиска клиентов</h4>
+          <p>Быстрая модель: как получать клиентов на первые 30 000–50 000 ₽, которые САМИ ищут таких специалистов.</p>
+        </div>
+      </div>
+      <div class="lesson-item">
+        <div class="lesson-num">5</div>
+        <div>
+          <h4>Схема заработка из 5 шагов на 150 000 ₽ в месяц</h4>
+          <p>Какие действия приносят 80% результата — чтобы не распыляться и быстро выйти на серьёзный доход.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:32px; margin-bottom:12px;" class="tag-frost">Часть 2 — личный разбор</div>
+
+    <div class="callout-violet">
+      <p><strong style="color:var(--white);">Персональная работа один на один.</strong> После тест-драйва вы поймёте, подходит ли вам это направление, и получите индивидуальный пошаговый план на 30 000–150 000 ₽. Мы проработаем каждый ваш страх и превратим его в план действий.</p>
+      <p style="margin-top:10px; font-size:14px; color:var(--text-muted);">Это тоже бесплатно. Мне важен результат учеников, а не их количество.</p>
+    </div>
+
+    <div class="text-center mt-32">
+      <a href="https://t.me/m/X9M56fGuODIy" class="btn">Да! Хочу бесплатный тест-драйв прямо сейчас →</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- TESTIMONIALS BLOCK 2 -->
+<section class="testimonials-bg">
+  <div class="section text-center">
+    <div class="section-label">И у вас получится</div>
+    <h2>Вот как получилось у них</h2>
+    <div class="testimonials" style="margin-top:28px;">
+      <div class="testimonial">
+        <img src="https://i.1.creatium.io/disk2/dd/6e/dc/e1461266a56b2aaf591cc55604eab5f58d/screenshot_433.png" alt="Отзыв" loading="lazy">
+        <div class="testimonial-body">
+          <div class="testimonial-badge">+65 000 руб/мес</div>
+          <p>«2 вечера в неделю — уже больше, чем на основной работе»</p>
+        </div>
+      </div>
+      <div class="testimonial">
+        <img src="https://i.1.creatium.io/disk2/6d/49/2c/2d2f31d82bedc2b741937eb25a58593d67/screenshot_438.png" alt="Отзыв" loading="lazy">
+        <div class="testimonial-body">
+          <div class="testimonial-badge">+90 000 руб/мес</div>
+          <p>«Первый клиент нашёлся в соседнем салоне — буквально за углом»</p>
+        </div>
+      </div>
+      <div class="testimonial">
+        <img src="https://i.1.creatium.io/disk2/4d/d1/f9/e12cfe616ec26be6f1a0860727053830f8/screenshot_435.png" alt="Отзыв" loading="lazy">
+        <div class="testimonial-body">
+          <div class="testimonial-badge">+130 000 руб/мес</div>
+          <p>«Вышел на 130К за 5 недель. Не верил, что так бывает»</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- URGENCY -->
+<section class="urgency-bg">
+  <div class="urgency-inner">
+    <div class="limit-badge">⚠️ Ограниченное предложение</div>
+    <h2>Всего 20 мест на тест-драйв в этом месяце</h2>
+    <p>Тест-драйв включает персональный разбор — мы не можем качественно проработать ситуацию у сотен людей одновременно. В прошлый раз все места разобрали за 2 дня.</p>
+    <a href="https://t.me/m/X9M56fGuODIy" class="btn-outline">Занять своё место →</a>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-bg">
+  <div class="orb orb orb-f1"></div>
+  <div class="orb orb orb-f2"></div>
+  <div class="final-inner">
+    <div class="section-label">Как получить доступ</div>
+    <h2>Три шага — и вы внутри</h2>
+    <p>Всё просто и быстро — не запутаетесь</p>
+
+    <ul class="steps-list">
+      <li><span class="num">1</span> Нажмите на кнопку ниже</li>
+      <li><span class="num">2</span> Напишите в личные сообщения: <strong>«Хочу на тест-драйв»</strong></li>
+      <li><span class="num">3</span> Пройдите небольшой опрос — получите доступ к урокам</li>
+    </ul>
+
+    <a href="https://t.me/m/X9M56fGuODIy" class="btn" style="font-size:17px; padding:20px 52px;">Да! Хочу тест-драйв прямо сейчас →</a>
+    <p class="free-label">Бесплатно · Без регистрации · Только практика</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 НейроБаза · Дмитрий Ледовских</p>
+  <p style="margin-top:6px;">Результаты участников индивидуальны и не являются гарантией дохода</p>
+</footer>
+
+</body>
+</html>
